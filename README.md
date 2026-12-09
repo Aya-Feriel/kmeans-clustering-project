@@ -7,7 +7,7 @@ Projet d'analyse de données : clustering avec l'algorithme K-means en Python.
 - Oujdane Gudda
 
 ## Dataset
-[spotify_songs.csv (TidyTuesday 2020-01-21)](https://raw.githubusercontent.com/rfordatascience/tidytuesday/master/data/2020/2020-01-21/spotify_songs.csv)
+[CC GENERAL.csv (Credit Card Customer Segmentation)](https://raw.githubusercontent.com/amgad2509/Credit-Card-Customer-Segmentation/refs/heads/main/CC%20GENERAL.csv)
 
 ## Contenu
 - `kmeans_project.ipynb` : le notebook complet (code + résultats)
